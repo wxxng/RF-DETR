@@ -1,0 +1,27 @@
+# RF-DETR training environment
+# Install torch separately first according to your CUDA version:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+# Then:
+#   pip install -r requirements_rfdetr.txt
+
+rfdetr==1.7.0rc0
+roboflow==1.3.7
+opencv-python==4.13.0.92
+pillow>=10.0.0
+numpy>=1.26,<3
+matplotlib
+tqdm
+pyyaml
+scipy
+scikit-learn
+pycocotools
+albumentations
+supervision
+tensorboard
+wandb
+mlflow
+accelerate
+huggingface-hub
+transformers
+safetensors
+pytorch-lightning
