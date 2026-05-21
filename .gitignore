@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# weights & artifacts
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.onnx
+
+# data outputs (keep inputs out of git unless small)
+data/outputs/*
+!data/outputs/.gitkeep
+data/inputs/*
+!data/inputs/.gitkeep
+
+.vscode/
+.idea/
+.DS_Store
